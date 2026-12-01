@@ -2033,8 +2033,13 @@ packages:
     resolution: {integrity: sha512-b6suED+5/3rTpUBdG1gupIl8MPFCAMA0QXwmljLhvCUKcUvdE4gWky9zpuGCcXHOsz4J9wPGNWq6OKpmIzz3hQ==}
     hasBin: true
 
+<<<<<<< HEAD
   flatted@3.5.0:
     resolution: {integrity: sha512-H1rcmGe7Uf0PeYcuqKoc+/0+b1QX5QEya1kPyJhx4JnZcQateq0R0MGBi6aHSPuptJ/EtnnP94/saw0M3pOJTw==}
+=======
+  flatted@3.5.1:
+    resolution: {integrity: sha512-qzp88St5qssOkS6hnWEvsFqE6SGoQtamMc6ghNo2s2idGn3rvHl/mdmLKQr5egZeVcqHfVCXtPoY+DP0flzPTg==}
+>>>>>>> cc6d41951bd2bbc65cf40e03374fd8313a9d8bbd
 
   focus-trap@7.8.0:
     resolution: {integrity: sha512-/yNdlIkpWbM0ptxno3ONTuf+2g318kh2ez3KSeZN5dZ8YC6AAmgeWz+GasYYiBJPFaYcSAPeu4GfhUaChzIJXA==}
@@ -5908,7 +5913,11 @@ snapshots:
     dependencies:
       '@types/eslint': 9.6.1
       eslint: 9.39.5(jiti@2.7.0)
+<<<<<<< HEAD
       flatted: 3.5.0
+=======
+      flatted: 3.5.1
+>>>>>>> cc6d41951bd2bbc65cf40e03374fd8313a9d8bbd
       jest-worker: 29.7.0
       micromatch: 4.0.8
       normalize-path: 3.0.0
@@ -6039,14 +6048,22 @@ snapshots:
 
   flat-cache@4.0.1:
     dependencies:
+<<<<<<< HEAD
       flatted: 3.5.0
+=======
+      flatted: 3.5.1
+>>>>>>> cc6d41951bd2bbc65cf40e03374fd8313a9d8bbd
       keyv: 4.5.4
 
   flat-util@1.1.11: {}
 
   flat@5.0.2: {}
 
+<<<<<<< HEAD
   flatted@3.5.0: {}
+=======
+  flatted@3.5.1: {}
+>>>>>>> cc6d41951bd2bbc65cf40e03374fd8313a9d8bbd
 
   focus-trap@7.8.0:
     dependencies:
